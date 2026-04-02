@@ -3,6 +3,9 @@
   "WorkspaceRootPath": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.3A\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9748236B-D2D9-5163-615C-19A7239C8FD6}|..\\UnitTest9\\UnitTest9.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\UnitTest9\\UnitTest9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AF34A2E6-E731-4142-8E54-0B6B0F44235A}|3.3A.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.3A\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{AF34A2E6-E731-4142-8E54-0B6B0F44235A}|3.3A.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -75,6 +78,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTest9.cpp",
+              "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\UnitTest9\\UnitTest9.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest9\\UnitTest9.cpp",
+              "ToolTip": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\UnitTest9\\UnitTest9.cpp",
+              "RelativeToolTip": "..\\UnitTest9\\UnitTest9.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-02T13:59:08.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.3A\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
@@ -87,7 +103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "VectorN.cpp",
               "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.3A\\VectorN.cpp",
               "RelativeDocumentMoniker": "VectorN.cpp",
@@ -95,12 +111,11 @@
               "RelativeToolTip": "VectorN.cpp",
               "ViewState": "AgIAAEsAAAAAAAAAAAAAAFgAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-04-01T18:31:05.974Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-01T18:31:05.974Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "VectorN.h",
               "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.3A\\VectorN.h",
               "RelativeDocumentMoniker": "VectorN.h",
@@ -108,8 +123,7 @@
               "RelativeToolTip": "VectorN.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-04-01T18:30:00.569Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-01T18:30:00.569Z"
             }
           ]
         }
